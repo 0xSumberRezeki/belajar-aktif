@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "belajar-aktif"
+version = "0.1.0"
+description = "Belajar Aktif — a strict active-learning skill for AI agents: memory first, verified claims, security audit, human approval gate, isolated tests, proven methods only."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "0xSumberRezeki" }]
+keywords = ["ai-agent", "skill", "active-learning", "security", "verification"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/0xSumberRezeki/belajar-aktif"
+Repository = "https://github.com/0xSumberRezeki/belajar-aktif"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
